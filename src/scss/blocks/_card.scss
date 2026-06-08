@@ -28,9 +28,9 @@
   &__badge {
     align-self: flex-start;
     padding: 5px 11px;
-    font-size: 13px;
-    font-weight: 700;
-    line-height: 1.2;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
     color: $color-white;
     border-radius: 4px;
     margin-bottom: 18px;
@@ -43,9 +43,9 @@
   }
 
   &__title {
-    font-size: clamp(17px, 1.15vw, 19px);
+    font-size: clamp(17px, 1.15vw, 20px);
     font-weight: 700;
-    line-height: 1.35;
+    line-height: 1.5;
     color: $color-navy;
     margin-bottom: 18px;
   }
@@ -57,8 +57,9 @@
   }
 
   &__price {
-    font-size: 16px;
+    font-size: 18px;
     font-weight: 700;
+    line-height: 1.5;
     color: $color-red;
   }
 
@@ -70,7 +71,9 @@
   }
 
   &__author {
-    font-size: 15px;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.5;
     color: $color-gray;
   }
 }
