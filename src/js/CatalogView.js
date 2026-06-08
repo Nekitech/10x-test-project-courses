@@ -103,11 +103,14 @@ export class CatalogView {
   #createCard(course) {
     const card = this.#el('article', 'card');
 
-    const media = this.#el('div', 'card__image');
+    const media = this.#el('div', 'card__image card__image--loading');
     const image = this.#el('img');
     image.src = course.image;
     image.alt = course.title;
     image.loading = 'lazy';
+    const onImageSettled = () => media.classList.remove('card__image--loading');
+    image.addEventListener('load', onImageSettled, { once: true });
+    image.addEventListener('error', onImageSettled, { once: true });
     media.appendChild(image);
 
     const body = this.#el('div', 'card__body');

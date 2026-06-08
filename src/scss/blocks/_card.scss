@@ -1,5 +1,16 @@
 @use '../variables' as *;
 
+@keyframes card-shimmer {
+  from { background-position: -600px 0; }
+  to   { background-position: 600px 0; }
+}
+
+@mixin shimmer {
+  background: linear-gradient(90deg, #ebebeb 25%, #f5f5f5 50%, #ebebeb 75%);
+  background-size: 1200px 100%;
+  animation: card-shimmer 1.6s ease infinite;
+}
+
 .card {
   display: flex;
   flex-direction: column;
@@ -75,5 +86,14 @@
     font-weight: 400;
     line-height: 1.5;
     color: $color-gray;
+  }
+
+  // Shimmer на отдельном изображении до его загрузки
+  &__image--loading {
+    @include shimmer;
+
+    img {
+      opacity: 0;
+    }
   }
 }
