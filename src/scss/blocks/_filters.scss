@@ -1,0 +1,47 @@
+@use '../variables' as *;
+
+.filters {
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: clamp(14px, 1.6vw, 28px);
+  }
+
+  &__button {
+    position: relative;
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 2px;
+    padding: 8px 4px;
+    font-size: clamp(14px, 1vw, 16px);
+    font-weight: 700;
+    line-height: 1.2;
+    color: $color-gray-muted;
+    white-space: nowrap;
+    transition: color 0.15s ease;
+
+    &:hover {
+      color: $color-navy;
+    }
+
+    &--active {
+      padding: 8px 16px;
+      color: $color-red-active;
+      border: 1px solid $color-red-active;
+      border-radius: 8px;
+
+      &:hover {
+        color: $color-red-active;
+      }
+    }
+  }
+
+  &__count {
+    font-size: 0.7em;
+    font-weight: 700;
+    line-height: 1;
+    color: inherit;
+    opacity: 0.85;
+  }
+}

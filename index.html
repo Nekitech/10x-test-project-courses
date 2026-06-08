@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our online courses</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="dist/css/main.css">
+</head>
+<body>
+  <main class="courses">
+    <div class="decor" aria-hidden="true">
+      <img class="decor__item decor__item--dots" src="assets/img/decor-dots.png" alt="">
+      <img class="decor__item decor__item--quotes" src="assets/img/decor-quotes.png" alt="">
+      <img class="decor__item decor__item--arrows" src="assets/img/decor-arrows.png" alt="">
+    </div>
+
+    <div class="courses__inner">
+      <header class="courses__header">
+        <p class="courses__eyebrow">Enjoy your studying!</p>
+        <h1 class="courses__title">Our online courses</h1>
+      </header>
+
+      <div class="courses__toolbar">
+        <nav class="filters">
+          <ul class="filters__list" id="filters"></ul>
+        </nav>
+
+        <form class="search" role="search" id="search-form">
+          <input
+            class="search__input"
+            id="search-input"
+            type="search"
+            name="search"
+            placeholder="Search course..."
+            autocomplete="off"
+            aria-label="Search course">
+          <span class="search__icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="9" cy="9" r="6.25" stroke="currentColor" stroke-width="1.5"/>
+              <line x1="13.94" y1="13.88" x2="17.5" y2="17.44" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </span>
+        </form>
+      </div>
+
+      <div class="courses__grid" id="grid"></div>
+
+      <p class="courses__status" id="status" hidden></p>
+      <p class="courses__empty" id="empty" hidden>No courses found.</p>
+
+      <div class="courses__footer">
+        <button class="load-more" id="load-more" type="button">
+          <img class="load-more__icon" src="assets/img/icon-refresh.png" alt="">
+          <span class="load-more__text">Load more</span>
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="src/js/app.js"></script>
+</body>
+</html>

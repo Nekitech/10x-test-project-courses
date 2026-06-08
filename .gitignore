@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.vercel/
+.DS_Store
+
+README.md
+
+.idea/
+.env
+src/js/endpoint.js

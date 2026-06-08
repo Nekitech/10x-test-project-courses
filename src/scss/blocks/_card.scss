@@ -1,0 +1,76 @@
+@use '../variables' as *;
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: $color-white;
+  box-shadow: 0 16px 40px rgba(31, 33, 44, 0.08);
+
+  &__image {
+    aspect-ratio: 39 / 24;
+    overflow: hidden;
+    background-color: $color-yellow;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: clamp(20px, 1.6vw, 26px);
+  }
+
+  &__badge {
+    align-self: flex-start;
+    padding: 5px 11px;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: $color-white;
+    border-radius: 4px;
+    margin-bottom: 18px;
+
+    &--marketing { background-color: $badge-marketing; }
+    &--management { background-color: $badge-management; }
+    &--hr { background-color: $badge-hr; }
+    &--design { background-color: $badge-design; }
+    &--development { background-color: $badge-development; }
+  }
+
+  &__title {
+    font-size: clamp(17px, 1.15vw, 19px);
+    font-weight: 700;
+    line-height: 1.35;
+    color: $color-navy;
+    margin-bottom: 18px;
+  }
+
+  &__meta {
+    display: flex;
+    align-items: center;
+    margin-top: auto;
+  }
+
+  &__price {
+    font-size: 16px;
+    font-weight: 700;
+    color: $color-red;
+  }
+
+  &__sep {
+    width: 1px;
+    height: 16px;
+    margin: 0 12px;
+    background-color: $color-border;
+  }
+
+  &__author {
+    font-size: 15px;
+    color: $color-gray;
+  }
+}
